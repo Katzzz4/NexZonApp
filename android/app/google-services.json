@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "312358323062",
+    "project_id": "nexzon-fe831",
+    "storage_bucket": "nexzon-fe831.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:312358323062:android:2a7709a18a040accbcf057",
+        "android_client_info": {
+          "package_name": "com.example.nexzon_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBx7BsuubHUKpTNowz7hCPJ7gVn3eUNl2U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
